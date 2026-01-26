@@ -38,8 +38,8 @@ Your notes preserved and clarified:
 TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. It adds optional static types and compile-time checks to help catch errors early.
 
 <p align="center">
-   <img src="image.png" alt="TS vs JS diagram" width="360" />
-   <img src="image-1.png" alt="TS vs JS diagram 2" width="360" />
+   <img src="image.png" alt="TS vs JS diagram" width="640" />
+   <img src="image-1.png" alt="TS vs JS diagram 2" width="640" />
 </p>
 
 ### TS vs JS Ecosystem
