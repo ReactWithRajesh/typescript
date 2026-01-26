@@ -16,8 +16,8 @@ Microsoft in 2012
  * strong framework
 
 # TS vs JS 
- - ![alt text](image.png)
- - ![alt text](image-1.png)
+ ![alt text](image.png)
+ ![alt text](image-1.png)
 
 # VS Code extenstion for ts/js
    ## * ESlint
@@ -38,4 +38,4 @@ Microsoft in 2012
         - improve debuging easier by enhance readibility of error messages 
 
  ### TS VS JS Ecosystem 
- - ![alt text](image-2.png)
+ ![alt text](image-2.png)
