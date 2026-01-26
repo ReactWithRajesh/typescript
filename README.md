@@ -38,4 +38,4 @@ Microsoft in 2012
         - improve debuging easier by enhance readibility of error messages 
 
  ### TS VS JS Ecosystem 
- ![alt text](image-2.png)
+ -![alt text](image-2.png)
